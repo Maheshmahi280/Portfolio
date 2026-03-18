@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahesh | Personal Portfolio</title>
+    <meta
+      name="description"
+      content="Mahesh's personal portfolio - Full Stack Developer from India"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="#home" class="logo">Mahesh</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="hero-small">Full Stack Developer</p>
+            <h1>Hi, I'm <span>Mahesh</span></h1>
+            <h2>From India</h2>
+            <p class="typing-line">I build <span id="typingText" class="typing-text"></span></p>
+
+            <div class="hero-actions">
+              <a href="Mahesh_Resume.pdf" class="btn btn-primary" download>Download Resume</a>
+              <a href="#contact" class="btn btn-ghost">Let's Connect</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap reveal delay-1">
+            <div class="image-glow"></div>
+            <img
+              src="IMG20260206102052.jpg"
+              alt="Portrait of Mahesh"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container about-grid">
+          <div class="about-text reveal">
+            <h2 class="section-title">About Me</h2>
+            <p>
+              I'm Mahesh, a Computer Science student passionate about building
+              modern web applications with clean UI, smooth user experiences,
+              and scalable backend systems. I enjoy turning ideas into
+              full-featured digital products.
+            </p>
+          </div>
+
+          <div class="about-cards reveal delay-1">
+            <article class="glass-card">
+              <h3>Skills</h3>
+              <ul class="tag-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Python</li>
+              </ul>
+            </article>
+
+            <article class="glass-card">
+              <h3>Education</h3>
+              <p>B.Tech in Computer Science (Pursuing)</p>
+              <p>Focused on web technologies, algorithms, and software design.</p>
+            </article>
+
+            <article class="glass-card">
+              <h3>Projects</h3>
+              <p>Built academic and personal projects in frontend, backend, and full-stack domains.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services section">
+        <div class="container">
+          <h2 class="section-title reveal">Services</h2>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <h3>Web Development</h3>
+              <p>
+                Responsive, performant, and accessible websites tailored for
+                modern businesses and personal brands.
+              </p>
+            </article>
+
+            <article class="service-card reveal delay-1">
+              <h3>UI/UX Design</h3>
+              <p>
+                User-focused interfaces with clean layouts, smooth interactions,
+                and consistent visual systems.
+              </p>
+            </article>
+
+            <article class="service-card reveal delay-2">
+              <h3>Backend Development</h3>
+              <p>
+                Robust APIs and backend logic with secure architecture and
+                scalable data flow.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio section">
+        <div class="container">
+          <h2 class="section-title reveal">Portfolio</h2>
+
+          <div class="portfolio-grid">
+            <article class="project-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80"
+                alt="AgriConnect project preview"
+              />
+              <div class="project-overlay">
+                <h3>AgriConnect</h3>
+                <p>Platform connecting farmers, buyers, and suppliers with smart digital workflows.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-1">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+                alt="Task management app preview"
+              />
+              <div class="project-overlay">
+                <h3>TaskFlow</h3>
+                <p>A productivity web app for managing tasks, deadlines, and team collaboration.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-2">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80"
+                alt="E-commerce website preview"
+              />
+              <div class="project-overlay">
+                <h3>ShopSphere</h3>
+                <p>Modern e-commerce interface with product filtering and secure checkout flows.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"
+                alt="Portfolio website preview"
+              />
+              <div class="project-overlay">
+                <h3>Dev Portfolio</h3>
+                <p>A personal branding website focused on speed, interactions, and clean storytelling.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-1">
+              <img
+                src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80"
+                alt="Analytics dashboard preview"
+              />
+              <div class="project-overlay">
+                <h3>Insight Dashboard</h3>
+                <p>Data visualization dashboard for monitoring trends and business performance.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal delay-2">
+              <img
+                src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=900&q=80"
+                alt="Chat application preview"
+              />
+              <div class="project-overlay">
+                <h3>ConnectChat</h3>
+                <p>Real-time chat application with group channels, user presence, and notifications.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <h2 class="section-title">Contact</h2>
+            <p>Let's build something meaningful together.</p>
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal delay-1" id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Mahesh. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
